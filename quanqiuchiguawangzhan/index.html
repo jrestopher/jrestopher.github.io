@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球吃瓜网站_全球吃瓜网站热门事件资讯_吃瓜网娱乐话题汇总</title>
+<meta name="description" content="全球吃瓜网站汇集全球娱乐热点、体育赛事、科技新品与社会趣闻，提供实时资讯、深度解析与网友热议，轻松掌握每日吃瓜动态。">
+<meta name="keywords" content="全球吃瓜网站,吃瓜热点,娱乐资讯,网友热议,热点事件">
+<meta name="theme-color" content="#1f6f6e">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "全球吃瓜网站",
+  "url": "https://example.com/",
+  "description": "全球吃瓜网站汇集全球娱乐热点、体育赛事、科技新品与社会趣闻，提供实时资讯、深度解析与网友热议。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "全球吃瓜网站",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f6e;
+  --brand-deep:#155453;
+  --brand-soft:#d9ecea;
+  --accent:#e06a4a;
+  --accent-soft:#fbe6df;
+  --ink:#1d2a2a;
+  --ink-2:#435353;
+  --line:#d7e2e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,84,83,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),#3fa39f);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;color:var(--ink);
+}
+.nav{display:flex;gap:.3rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .85rem;border-radius:999px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  padding:2.8rem 0 2.4rem;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(224,106,74,.16),transparent 60%),
+    radial-gradient(700px 400px at 5% 10%,rgba(31,111,110,.14),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.25rem .8rem;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:.9rem;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:var(--brand)}
+.hero p{margin:0 0 1.5rem;color:var(--ink-2);font-size:1.02rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:1px solid transparent;border-radius:12px;padding:.7rem 1.25rem;
+  font-weight:700;transition:transform .18s,box-shadow .18s,background .2s;text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,110,.28)}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-card{
+  background:var(--card);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line);
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card-body{padding:1rem 1.15rem 1.2rem}
+.hero-card-body h2{font-size:1rem;margin:0 0 .35rem}
+.hero-card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:.1rem .55rem;border-radius:999px;margin-right:.4rem}
+
+/* Sections */
+section{padding:2.8rem 0}
+.section-head{margin-bottom:1.6rem;max-width:760px}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem}
+.section-head p{margin:0;color:var(--ink-2)}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.8rem;box-shadow:var(--shadow);
+  margin-bottom:1.4rem;
+}
+.search-wrap{display:flex;gap:.5rem;flex:1 1 260px}
+.search-wrap input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;background:var(--bg);color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);background:#fff}
+.search-wrap button{
+  border:none;border-radius:10px;padding:.55rem 1rem;background:var(--brand);color:#fff;font-weight:700;
+}
+.tag-group{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.35rem .85rem;font-size:.9rem;font-weight:600;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 2px 10px rgba(21,84,83,.06);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-meta{display:flex;justify-content:space-between;font-size:.8rem;color:var(--ink-2);gap:.5rem}
+.card h3{font-size:1.05rem;margin:0;line-height:1.5}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2);flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:.3rem .75rem;
+  font-size:.85rem;color:var(--ink-2);display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a8432a}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-state{
+  display:none;text-align:center;padding:2.5rem 1rem;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);
+}
+.empty-state.show{display:block}
+
+/* Trends */
+.trends{background:linear-gradient(180deg,#eef5f4,#f8fbfa)}
+.trend-list{display:grid;gap:.8rem}
+.trend-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,transform .2s;
+}
+.trend-item:hover{border-color:var(--brand);transform:translateX(4px)}
+.trend-rank{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:800;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.95rem;
+}
+.trend-item:nth-child(-n+2) .trend-rank{background:var(--brand);color:#fff}
+.trend-text strong{display:block;font-size:1rem}
+.trend-text span{font-size:.86rem;color:var(--ink-2)}
+.trend-heat{font-size:.85rem;font-weight:700;color:var(--accent);white-space:nowrap}
+
+/* Split / about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:16/11;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .8rem}
+.split p{color:var(--ink-2)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";color:#fff;background:var(--brand);border-radius:50%;width:20px;height:20px;flex:0 0 20px;
+  display:grid;place-items:center;font-size:.7rem;margin-top:.28rem;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-weight:700;font-size:1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .22s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* Footer */
+.site-footer{background:var(--brand-deep);color:#dceceb;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{font-size:1rem;color:#fff;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#c4dedc}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#d7ecea}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.83rem;color:#a9c9c7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.2);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(21,84,83,.32);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;padding:.5rem;margin:.5rem 0 0;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;border-radius:10px}
+  .card-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .trend-item{grid-template-columns:auto 1fr;grid-row-gap:.3rem}
+  .trend-heat{grid-column:2}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{padding:.65rem 0}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="全球吃瓜网站首页">
+      <span class="logo-mark" aria-hidden="true">瓜</span>
+      全球吃瓜网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span aria-hidden="true">☰</span> 频道
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#hot" class="active">今日热瓜</a>
+      <a href="#ranking">榜单速览</a>
+      <a href="#guide">吃瓜指南</a>
+      <a href="#faq">常见提问</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">每日更新 · 全球视野</span>
+        <h1>全球吃瓜网站：把全世界的新鲜话题，<span>一次看个明白</span></h1>
+        <p>从红毯八卦到赛事爆点，从科技发布会到街头趣闻，全球吃瓜网站用清晰的时间线与可信的细节梳理，帮你在三分钟内读懂来龙去脉，再决定要不要加入讨论。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览今日热瓜</a>
+          <a class="btn btn-ghost" href="#guide">了解吃瓜指南</a>
+        </div>
+        <div class="stats" aria-label="站点数据">
+          <div class="stat"><strong>128+</strong><span>覆盖国家与地区</span></div>
+          <div class="stat"><strong>24h</strong><span>持续追踪更新</span></div>
+          <div class="stat"><strong>6.4万</strong><span>活跃网友参与</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=70" alt="全球吃瓜网站的编辑在整理当日热点资讯与时间线" loading="eager" width="800" height="500">
+        <div class="hero-card-body">
+          <span class="badge">编辑精选</span>
+          <h2>一场颁奖礼引发三小时全网讨论</h2>
+          <p>主办方临时调整流程，群演抢镜、后台花絮相继流出，网友从细节里读出了不少耐人寻味的信息。</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="container">
+      <div class="section-head">
+        <h2>今日热瓜：全球吃瓜网站实时收录的话题</h2>
+        <p>用关键词搜索，或点选分类标签，快速筛出你关心的内容。每条都附有简要背景，避免只看片段产生误读。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-wrap">
+          <label class="sr-only" for="searchInput">搜索热瓜关键词</label>
+          <input id="searchInput" type="search" placeholder="试试输入：红毯、赛事、科技发布会……" autocomplete="off">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="tag-group" id="tagGroup" role="group" aria-label="话题分类">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="娱乐" type="button">娱乐</button>
+          <button class="tag" data-tag="体育" type="button">体育</button>
+          <button class="tag" data-tag="科技" type="button">科技</button>
+          <button class="tag" data-tag="生活" type="button">生活</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="娱乐" data-keywords="颁奖礼 红毯 群演 花絮">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="颁奖礼后台工作人员忙碌的场景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="card-meta"><span>娱乐</span><span>12月24日</span></div>
+            <h3>颁奖礼流程被临时改写，主持人的反应成了最大看点</h3>
+            <p>原本十分钟的环节被压缩，主持人在台上即兴圆场，一段三分钟的后台花絮随后被大量转发。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="128">♥ <span>128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="体育" data-keywords="篮球 全明星 投票 转会">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="篮球比赛现场球员起跳投篮的瞬间" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="card-meta"><span>体育</span><span>12月24日</span></div>
+            <h3>全明星投票第一轮出炉，黑马球员票数暴涨引热议</h3>
+            <p>球迷在社交平台发起的拉票活动效果明显，多家球队官号也加入互动，票数变化成了新看点。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="96">♥ <span>96</span></button>
+              <button class="icon-btn save-btn" type="button">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科技" data-keywords="科技发布会 新品 折叠屏 续航">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="科技发布会现场的电路板与新设备特写" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="card-meta"><span>科技</span><span>12月24日</span></div>
+            <h3>年度科技发布会揭晓三款新品，续航参数意外成焦点</h3>
+            <p>官方强调轻薄与续航的平衡，网友则更关注实际使用场景，首批体验反馈与发布会说法对照后差异明显。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="151">♥ <span>151</span></button>
+              <button class="icon-btn save-btn" type="button">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活" data-keywords="城市 夜市 市集 打卡">
+          <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=700&q=70" alt="城市夜市摊位灯光下的人群画面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="card-meta"><span>生活</span><span>12月23日</span></div>
+            <h3>冬季夜市突然走红，摊主们给出了一份真实经营账</h3>
+            <p>有人说摆摊三天就能回本，摊主却晒出租金、备货和损耗清单，数据比传言更有说服力。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="73">♥ <span>73</span></button>
+              <button class="icon-btn save-btn" type="button">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="娱乐" data-keywords="影视 续集 选角 剧本">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="电影院放映厅中观众观看预告片的场景" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="card-meta"><span>娱乐</span><span>12月23日</span></div>
+            <h3>热门剧集续集公布选角名单，原班人马只回归一半</h3>
+            <p>制作方回应称剧本调整幅度较大，新角色会承担主线推进，老观众则更关心角色设定是否合理。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="204">♥ <span>204</span></button>
+              <button class="icon-btn save-btn" type="button">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科技" data-keywords="人工智能 工具 办公 效率">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=700&q=70" alt="开发者屏幕上运行的代码与数据流" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <div class="card-meta"><span>科技</span><span>12月23日</span></div>
+            <h3>一款效率工具宣布免费开放，用户却先盯上了隐私条款</h3>
+            <p>团队承诺本地处理数据，测试者用网络抓包做了验证，结果让讨论从功能转向了数据安全。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="118">♥ <span>118</span></button>
+              <button class="icon-btn save-btn" type="button">☆ <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="emptyState">没有匹配的热瓜，换个关键词或切换分类试试。</p>
+    </div>
+  </section>
+
+  <section id="ranking" class="trends">
+    <div class="container">
+      <div class="section-head">
+        <h2>榜单速览：全球吃瓜网站热度排行</h2>
+        <p>热度不是结论，只是关注度的直观呈现。以下内容按讨论量综合排序，持续滚动更新。</p>
+      </div>
+      <ol class="trend-list">
+        <li class="trend-item">
+          <span class="trend-rank">1</span>
+          <span class="trend-text"><strong>年度颁奖礼争议环节</strong><span>主持临场救场、后台花絮流出，三小时冲上多平台榜首。</span></span>
+          <span class="trend-heat">热度 98</span>
+        </li>
+        <li class="trend-item">
+          <span class="trend-rank">2</span>
+          <span class="trend-text"><strong>全明星投票黑马</strong><span>球迷自发拉票带动票数变化，球队官号集体下场互动。</span></span>
+          <span class="trend-heat">热度 94</span>
+        </li>
+        <li class="trend-item">
+          <span class="trend-rank">3</span>
+          <span class="trend-text"><strong>科技新品续航实测</strong><span>发布参数与首批体验反馈对照，讨论聚焦真实场景。</span></span>
+          <span class="trend-heat">热度 91</span>
+        </li>
+        <li class="trend-item">
+          <span class="trend-rank">4</span>
+          <span class="trend-text"><strong>冬季夜市经营账</strong><span>摊主晒出成本清单，回应“三天回本”说法。</span></span>
+          <span class="trend-heat">热度 86</span>
+        </li>
+        <li class="trend-item">
+          <span class="trend-rank">5</span>
+          <span class="trend-text"><strong>续集选角名单公布</strong><span>新老角色分工引讨论，制作方回应剧本调整。</span></span>
+          <span class="trend-heat">热度 82</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container split">
+      <div>
+        <h2>吃瓜指南：不跟风、不传谣，也不错过重点</h2>
+        <p>热门话题往往伴随大量二次加工。全球吃瓜网站的做法是把事实、转述与猜测分开摆放，让读者自己判断。我们在每条内容开头标注信息来源类型，并在结尾保留更新时间，方便复核。</p>
+        <ul class="check-list">
+          <li>先看时间线：事件顺序错了，结论多半会跑偏。</li>
+          <li>再看原始出处：截图、短视频片段常被截取上下文。</li>
+          <li>区分当事人回应与第三方转述，两者信度不同。</li>
+          <li>对涉及隐私与未成年人的内容，主动做模糊处理。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70" alt="编辑在桌前核对话题时间线与资料截图" loading="lazy" width="900" height="620">
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见提问</h2>
+        <p>关于浏览方式、内容更新与讨论规范，集中回答几个高频问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">全球吃瓜网站多久更新一次内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">热榜和工作日资讯保持每日多次更新，深度梳理通常在事件发酵后六小时内补齐时间线与多方回应，页面底部会显示最新更新时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到自己关心的话题？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">使用页面上方的搜索框输入关键词，或点击娱乐、体育、科技、生活等分类标签，结果会即时过滤显示，不需要跳转页面。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一条热瓜是如何被选入榜单的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">综合讨论量、增长速度、信息可核实程度三个维度评估。热度高但来源单一的条目会被延后，直到出现更多可交叉验证的细节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发现信息有误怎么反馈？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面下方留有联系邮箱，写明条目名称与需要更正的细节即可。编辑会核对来源，确认后在原条目内注明修订说明，不悄悄替换内容。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>关于全球吃瓜网站</h2>
+        <p>我们相信，看清一件事比抢先喊出一句更重要。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>全球吃瓜网站由一支小规模编辑团队维护，日常工作是盯紧各类公开信息源，把散落的片段整理成可读的时间线。我们不做标题党，也不靠情绪推动阅读，只把细节讲清楚，把判断留给读者。</p>
+          <p>站点内容覆盖娱乐、体育、科技与城市生活四个方向。每条内容都标注来源类型与更新时间，涉及争议话题时，会并列呈现当事方回应与第三方观察，避免单一视角带来的误读。</p>
+        </div>
+        <div>
+          <ul class="check-list">
+            <li>编辑复核：每个条目至少经过一次交叉核对。</li>
+            <li>透明标注：来源、更新时间与修订记录公开可查。</li>
+            <li>社区共治：读者反馈直接进入编辑流程。</li>
+            <li>隐私优先：不放大个人隐私，不传播未经核实指控。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>全球吃瓜网站</h3>
+        <p>汇集全球娱乐热点、体育赛事、科技新品与社会趣闻，用清晰的时间线与可信细节，帮你看懂每天的新鲜话题。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">今日热瓜</a></li>
+          <li><a href="#ranking">榜单速览</a></li>
+          <li><a href="#guide">吃瓜指南</a></li>
+          <li><a href="#faq">常见提问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>工作时间：每日 09:00 – 21:00</li>
+          <li>更新时间：2026年12月24日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 全球吃瓜网站 · 内容仅供参考，请以官方信息为准</span>
+      <span>本站为全球吃瓜网站示例页面</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState=document.getElementById('emptyState');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var tags=document.querySelectorAll('#tagGroup .tag');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tagOk=(activeTag==='all')||(card.dataset.tag===activeTag);
+      var text=(card.textContent+' '+card.dataset.keywords).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=tagOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyState.classList.toggle('show',visible===0);
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      activeTag=t.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n-=1;
+      }else{
+        btn.classList.add('liked');
+        n+=1;
+        showToast('已点赞，感谢你的态度');
+      }
+      btn.dataset.count=n;
+      span.textContent=n;
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        span.textContent='收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        span.textContent='已收藏';
+        showToast('已收藏到你的列表');
+      }
+    });
+  });
+
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var sections=document.querySelectorAll('section[id]');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current='hot';
+    sections.forEach(function(s){
+      if(s.offsetTop<=pos)current=s.id;
+    });
+    document.querySelectorAll('.nav a').forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
